@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Демо»: конфетный островок с леденцовым деревом, лодочка под полосатым парусом и ноты над волнами. -->
+  <g stroke="#2a2233" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="800" height="500" fill="#d3f0f5" stroke="none"/>
+    <circle cx="664" cy="104" r="50" fill="#ffd970"/>
+    <path d="M664 30v-14M664 192v-14M590 104h-14M752 104h-14M612 52l-10-10M726 166l-10-10M716 52l10-10M612 156l-10 10" stroke-width="5"/>
+    <path d="M102 194c-26 0-28-34-2-38 2-30 42-38 58-16 12-32 66-32 74 4 28-10 52 12 42 38 14 8 8 14-6 12z" fill="#fffdf7"/>
+    <path d="M392 120c-18 0-20-24-2-27 2-20 30-26 41-11 9-22 47-22 52 3 20-7 37 9 30 27 10 5 6 9-4 8z" fill="#fffdf7"/>
+
+    <path d="M0 362q50-16 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V500H0z" fill="#7fd0dd"/>
+
+    <path d="M140 372c18-110 196-130 262 0z" fill="#f7a8c0"/>
+    <path d="M178 330c50-22 120-18 196 6" stroke="#fde0e8" stroke-width="12"/>
+    <path d="M208 296c40-16 92-14 136 4" stroke="#fde0e8" stroke-width="10"/>
+    <path d="M140 372c18-110 196-130 262 0z" fill="none"/>
+
+    <rect x="292" y="196" width="14" height="112" rx="5" fill="#fffdf7" stroke-width="5"/>
+    <circle cx="299" cy="186" r="46" fill="#ffd970"/>
+    <path d="M299 186m-6 0a8 8 0 1 1 14 6a19 19 0 1 1-30-12a31 31 0 1 1 46 28" fill="none" stroke="#ee7fa2" stroke-width="7"/>
+    <circle cx="299" cy="186" r="46" fill="none"/>
+
+    <path d="M206 318c0-26 14-40 28-40s28 14 28 40" fill="#a8e0bd"/>
+    <path d="M222 298c8-6 16-6 24 0" stroke="#def4e6" stroke-width="6"/>
+
+    <path d="M558 380V244" stroke-width="7"/>
+    <path d="M558 244l34 12-34 12z" fill="#ee7fa2" stroke-width="5"/>
+    <path d="M566 266v106h76z" fill="#fffdf7"/>
+    <path d="M572 300l28 0M572 324l46 0M572 348l60 0" stroke="#7fd0dd" stroke-width="8"/>
+    <path d="M566 266v106h76z" fill="none"/>
+    <path d="M474 382h190l-32 52H506z" fill="#ffbf94"/>
+    <circle cx="530" cy="404" r="7" fill="#fffdf7" stroke-width="4"/>
+    <circle cx="566" cy="404" r="7" fill="#fffdf7" stroke-width="4"/>
+    <circle cx="602" cy="404" r="7" fill="#fffdf7" stroke-width="4"/>
+
+    <path d="M0 424q50-16 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V500H0z" fill="#4fb8c9"/>
+    <path d="M70 462q30-10 60 0M330 470q30-10 60 0M600 464q30-10 60 0" stroke="#d3f0f5" stroke-width="5"/>
+
+    <ellipse cx="694" cy="262" rx="13" ry="10" fill="#2a2233" transform="rotate(-18 694 262)"/>
+    <path d="M705 258v-54q18 6 16 28" fill="none" stroke-width="5"/>
+    <ellipse cx="458" cy="226" rx="11" ry="8.5" fill="#2a2233" transform="rotate(-18 458 226)"/>
+    <ellipse cx="500" cy="214" rx="11" ry="8.5" fill="#2a2233" transform="rotate(-18 500 214)"/>
+    <path d="M467 222v-44l42-12v44" fill="none" stroke-width="5"/>
+    <path d="M467 178l42-12v10l-42 12z" fill="#2a2233" stroke-width="3"/>
+
+    <path d="M120 240l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#ffd970" stroke-width="4"/>
+    <path d="M736 300l5 11 11 5-11 5-5 11-5-11-11-5 11-5z" fill="#fffdf7" stroke-width="4"/>
+  </g>
+</svg>

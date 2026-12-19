@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Голоса»: три конфетных облачка речи над круглыми холмами, в одном звуковые полоски, в другом ноты, в третьем многоточие. -->
+  <g stroke="#2a2233" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="800" height="500" fill="#efe8fc" stroke="none"/>
+
+    <path d="M40 500c0-150 300-150 300 0z" fill="#c9b8f0"/>
+    <path d="M90 440c50-26 140-26 200 0" stroke="#ece5fb" stroke-width="10"/>
+    <path d="M500 500c0-130 300-130 300 0z" fill="#ffd970"/>
+    <path d="M560 450c40-20 120-20 180 0" stroke="#fff1c4" stroke-width="10"/>
+    <path d="M250 500c0-176 330-176 330 0z" fill="#a8e0bd"/>
+    <path d="M300 420c60-30 170-30 230 0" stroke="#def4e6" stroke-width="12"/>
+    <path d="M340 372c40-18 110-18 150 0" stroke="#def4e6" stroke-width="10"/>
+    <path d="M250 500c0-176 330-176 330 0z" fill="none"/>
+
+    <path d="M150 88h100a60 60 0 0 1 0 120h-66l-36 40 8-40h-6a60 60 0 0 1 0-120z" fill="#9edbe6"/>
+    <path d="M140 140v24M166 124v56M192 134v36M218 116v72M244 130v44M270 142v20" stroke-width="9"/>
+
+    <path d="M396 44h70a55 55 0 0 1 0 110h-14l12 40-38-40h-30a55 55 0 0 1 0-110z" fill="#f7a8c0"/>
+    <ellipse cx="410" cy="122" rx="12" ry="9" fill="#2a2233" transform="rotate(-18 410 122)"/>
+    <ellipse cx="454" cy="110" rx="12" ry="9" fill="#2a2233" transform="rotate(-18 454 110)"/>
+    <path d="M420 118v-44l44-12v44" fill="none" stroke-width="5"/>
+    <path d="M420 74l44-12v11l-44 12z" fill="#2a2233" stroke-width="3"/>
+
+    <path d="M612 128h70a50 50 0 0 1 0 100h-40l-28 34 6-34h-8a50 50 0 0 1 0-100z" fill="#ffd970"/>
+    <circle cx="617" cy="178" r="9" fill="#2a2233" stroke="none"/>
+    <circle cx="647" cy="178" r="9" fill="#2a2233" stroke="none"/>
+    <circle cx="677" cy="178" r="9" fill="#2a2233" stroke="none"/>
+
+    <path d="M560 52l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#fffdf7" stroke-width="4"/>
+    <path d="M96 262l5 11 11 5-11 5-5 11-5-11-11-5 11-5z" fill="#ffd970" stroke-width="4"/>
+    <path d="M736 286l5 11 11 5-11 5-5 11-5-11-11-5 11-5z" fill="#f7a8c0" stroke-width="4"/>
+    <circle cx="338" cy="230" r="7" fill="#9edbe6" stroke-width="4"/>
+    <circle cx="520" cy="250" r="6" fill="#fffdf7" stroke-width="4"/>
+  </g>
+</svg>
