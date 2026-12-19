@@ -18,6 +18,21 @@
  ],
  "items": [
   {
+   "id": "https://famousmonsterr.github.io/atvoice/russian-pack-tested/ru",
+   "url": "https://famousmonsterr.github.io/atvoice-site/#post-russian-pack-tested-ru",
+   "title": "Русская озвучка собрана и проверена в игре",
+   "language": "ru",
+   "content_html": "<p>Русский пакет для Adventure Time: Pirates of the Enchiridion собран и проверен в самой игре. Озвучено больше 2000 реплик, почти два часа речи, и пять морских песен исполняют сами герои. Подсказки обучения и реплики допроса тоже прочитаны вслух. Русский появляется в меню языков игры рядом с официальными языками. Оригинальный текст и звук остаются на месте, мод добавляет язык и ничего не убирает. Все голоса в пакете синтезированы. Голоса актёров не используются и не клонируются. Мод неофициальный, он не связан с создателями и издателями игры и не содержит её файлов. Дата публичного выпуска пока не назначена. Она появится на этой странице и в ленте раньше, чем где-то ещё. Остальные языки пойдут после русского выпуска.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:atvoice",
+    "lang:ru",
+    "type:progress",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
    "id": "https://famousmonsterr.github.io/atvoice/page-opened/ru",
    "url": "https://famousmonsterr.github.io/atvoice-site/#post-page-opened-ru",
    "title": "Открылась страница проекта",
@@ -28,6 +43,21 @@
     "game:atvoice",
     "lang:ru",
     "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/atvoice/russian-pack-tested/en",
+   "url": "https://famousmonsterr.github.io/atvoice-site/#post-russian-pack-tested-en",
+   "title": "The Russian voice-over is built and tested",
+   "language": "en",
+   "content_html": "<p>The Russian pack for Adventure Time: Pirates of the Enchiridion is assembled and checked in the game. More than 2,000 lines are voiced, just under two hours of speech, and five sea shanties are sung by the characters themselves. Tutorial hints and interrogation lines are read aloud as well. Russian appears in the game&#x27;s language menu next to the official languages. The original text and audio stay where they were: the mod adds a language and removes nothing. All voices in the pack are synthesized. No actor&#x27;s voice is used or cloned. The mod is unofficial, it has no connection to the makers or publishers of the game, and it contains no game files. The public release date is not set yet. It will be announced on this page and in the feed before anywhere else. Other languages come after the Russian release.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:atvoice",
+    "lang:en",
+    "type:progress",
     "ai-generated",
     "fan-mod"
    ]
