@@ -796,6 +796,34 @@ body.at-page .section-head h2 {
   color: var(--card);
 }
 
+/* поддержка студии: небольшие донаты на озвучку, текст общий со всеми сайтами сети */
+.at-support {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-4) var(--space-6);
+  margin-top: var(--space-6);
+  padding: var(--space-5) var(--space-6);
+  border: var(--at-stroke) solid var(--ink);
+  border-radius: var(--at-round);
+  background: linear-gradient(180deg, var(--at-gum) 0, var(--at-gum) 10px, var(--card) 10px);
+  box-shadow: var(--at-pop);
+}
+
+.at-support-copy {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.at-support-copy .eyebrow {
+  background: var(--at-gum-soft);
+}
+
+.at-support .at-chips {
+  margin-top: 0;
+}
+
 /* --- состояние и таблица языков --- */
 
 .at-status-cards {
@@ -1304,7 +1332,8 @@ body.at-page .foot {
 @media (max-width: 860px) {
   .at-videos,
   .at-status-cards,
-  .at-share {
+  .at-share,
+  .at-support {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -1484,7 +1513,8 @@ body.at-page .foot {
   }
 
   .at-demo-box,
-  .at-share {
+  .at-share,
+  .at-support {
     padding: var(--space-5);
   }
 
