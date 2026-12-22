@@ -40,7 +40,7 @@ Russian is out. The game already ships with English voice acting, so no other la
 
 ### When is the release?
 
-There is no date yet. It will appear on this page and in the feed first.
+It is out. The installer and the instruction are on the mod page on GitHub.
 
 ### Is this an official voice-over?
 
@@ -56,11 +56,11 @@ No. Russian is added to the language menu next to the official languages. The or
 
 ### What exactly is voiced?
 
-More than 2,000 lines, just under two hours of speech, five sea shanties, tutorial hints and interrogation lines.
+1313 story lines, about 73 minutes of speech. Crowd chatter, shouts and the sea shanties stay in English with Russian subtitles.
 
 ### What about other languages?
 
-They come after the Russian release. The list will be announced then.
+None are planned for this game: it already ships with English voice acting, and Russian was the missing one.
 
 ### Does the pack contain game files?
 
