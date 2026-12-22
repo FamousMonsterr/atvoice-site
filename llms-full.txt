@@ -1,6 +1,6 @@
 # Voice-over for Adventure Time: Pirates of the Enchiridion
 
-> Adventure Time: Pirates of the Enchiridion is an open-world game where Finn, Jake and the others talk only in subtitles. This project gives them Russian voices.
+> Adventure Time: Pirates of the Enchiridion shipped with English voices and no Russian anywhere. This project adds Russian voices beside the English ones.
 
 In progress. Unofficial fan projects, not affiliated with the developers or publishers of the games. All voices are synthesized; no real actor's voice is used or cloned. The mods contain no game files.
 
@@ -12,19 +12,18 @@ Status: In progress. I don't promise release dates. News appears here and in the
 
 ## Where it stands
 
-- The Russian voice-over is built and tested in the game.
-- More than 2,000 voiced lines, just under two hours of speech, and five sea shanties sung by the characters.
-- Russian appears in the game's language menu next to the official languages. The original text and audio stay in place.
-- Tutorial hints and interrogation lines are read aloud too.
+- The Russian voice-over is out: a free installer and a full instruction.
+- 1313 voiced lines, about 73 minutes of speech, 18 main characters with their own voices.
+- Everything that could not be recorded well (crowd chatter, shouts, the sea shanties) stays in the original English with Russian subtitles.
+- The original English voice acting stays in place; voice and text switch on and off separately.
 
 ## What is planned
 
-- Public release of the Russian pack. The date will be announced here first.
-- Other languages after the Russian release.
+- The Russian pack is publicly released and free.
 
 ## Languages
 
-Russian is recorded. The list of other languages will be announced after the Russian release.
+Russian is out. The game already ships with English voice acting, so no other languages are planned for this mod.
 
 ## Support
 
@@ -32,6 +31,21 @@ Russian is recorded. The list of other languages will be announced after the Rus
 - There is no separate goal for this game on Boosty yet. Donations support the studio as a whole.
 
 ## News
+
+### ATRussianVoice is out: Russian voices for Adventure Time
+
+Adventure Time: Pirates of the Enchiridion shipped with English voices and no Russian anywhere. From today the game speaks Russian. ATRussianVoice adds 1313 voiced lines, about 73 minutes of speech, with 18 main characters with their own voices.
+
+Every Russian line fits exactly the time slot of its English original, so nothing is cut off. Everything that could not be recorded well (crowd chatter, short shouts, the sea shanties) stays in the original English with Russian subtitles. The main menu gets a new item, About the Russian voice-over, next to the item of the text translation.
+
+The installer and the full instruction live on the mod page: https://github.com/FamousMonsterr/ATRussianVoice/releases/tag/v1.3.0
+
+All voices are synthesized from written descriptions of the characters. No actor's voice is used or cloned. The mod is unofficial, not connected with Climax Studios, Outright Games or Cartoon Network, and contains no game files; you need your own copy of the game. The original English voice acting stays in place and switches back any time.
+
+It stays free. There will be no other voice-over languages for this game: it already ships with voice acting, and Russian was the missing one.
+
+Mod page: <https://github.com/FamousMonsterr/ATRussianVoice/releases/tag/v1.3.0>
+Discord: <https://discord.gg/eaqKZHJM2Y>
 
 ### The Russian voice-over is built and tested
 
@@ -82,13 +96,13 @@ They come after the Russian release. The list will be announced then.
 
 No. The studio's mods contain no game files.
 
-### Does Adventure Time: Pirates of the Enchiridion have voice acting?
+### Does Adventure Time: Pirates of the Enchiridion have Russian voice acting?
 
-No. Finn, Jake and the others talk only in subtitles. This project gives them Russian voices.
+Not in the game itself: it shipped with English voices only. This fan mod adds Russian voices beside the English ones, and the original stays available at any time.
 
 ### Is there a Russian voice-over mod for Adventure Time: Pirates of the Enchiridion?
 
-Yes. It is built and tested in the game: more than 2,000 lines, just under two hours of speech and five sea shanties. The public release date will be announced on this page first.
+Yes, and it is out: 1313 voiced lines, about 73 minutes of speech, 18 main characters with their own voices. The installer and the instruction are on the mod page.
 
 ## Pages
 

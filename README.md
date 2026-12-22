@@ -1,6 +1,6 @@
 # Voice-over for Adventure Time: Pirates of the Enchiridion
 
-Adventure Time: Pirates of the Enchiridion is an open-world game where Finn, Jake and the others talk only in subtitles. This project gives them Russian voices.
+Adventure Time: Pirates of the Enchiridion shipped with English voices and no Russian anywhere. This project adds Russian voices beside the English ones.
 
 - Site: https://famousmonsterr.github.io/atvoice-site/
 - Russian page: https://famousmonsterr.github.io/atvoice-site/ru/
@@ -22,7 +22,7 @@ Free when released. All voices are synthesized from written descriptions of char
 
 ## Озвучка Adventure Time: Pirates of the Enchiridion
 
-Adventure Time: Pirates of the Enchiridion - игра с открытым миром, где Финн, Джейк и остальные говорят только субтитрами. Этот проект даёт им русские голоса.
+Adventure Time: Pirates of the Enchiridion вышла с английской озвучкой и совсем без русского. Этот проект добавляет русские голоса рядом с английскими.
 
 - Сайт: https://famousmonsterr.github.io/atvoice-site/
 - Русская страница: https://famousmonsterr.github.io/atvoice-site/ru/

@@ -4,7 +4,7 @@
  "home_page_url": "https://famousmonsterr.github.io/atvoice-site/",
  "feed_url": "https://famousmonsterr.github.io/atvoice-site/feed.json",
  "language": "en",
- "description": "Adventure Time: Pirates of the Enchiridion is an open-world game where Finn, Jake and the others talk only in subtitles. This project gives them Russian voices.",
+ "description": "Adventure Time: Pirates of the Enchiridion shipped with English voices and no Russian anywhere. This project adds Russian voices beside the English ones.",
  "tags": [
   "game:atvoice",
   "ai-generated",
@@ -17,6 +17,36 @@
   }
  ],
  "items": [
+  {
+   "id": "https://famousmonsterr.github.io/atvoice/atvoice-russian-release/ru",
+   "url": "https://famousmonsterr.github.io/atvoice-site/#post-atvoice-russian-release-ru",
+   "title": "Вышла ATRussianVoice: русская озвучка Adventure Time",
+   "language": "ru",
+   "content_html": "<p>Adventure Time: Pirates of the Enchiridion вышла с английской озвучкой и совсем без русского. С сегодняшнего дня игра говорит по-русски. ATRussianVoice добавляет 1313 озвученных реплик, примерно 73 минуты речи, у 18 главных героев свои голоса. Каждая русская реплика занимает ровно слот своей английской, поэтому ничего не обрывается. Разговоры прохожих и врагов, короткие возгласы и морские песни оставлены в английском оригинале с русскими субтитрами. В главном меню появился пункт «О русской озвучке», рядом с пунктом текстового перевода. Установщик и полная инструкция лежат на странице мода: https://github.com/FamousMonsterr/ATRussianVoice/releases/tag/v1.3.0 Все голоса синтезированы по письменным описаниям персонажей, голоса актёров не используются и не клонируются. Мод неофициальный, он не связан с Climax Studios, Outright Games и Cartoon Network и не содержит файлов игры, нужна своя копия игры. Английская озвучка остаётся на месте и включается обратно в любой момент. Мод бесплатный и таким останется. Других языков озвучки для этой игры не будет: в игре есть встроенная озвучка, русского не хватало одного. Страница мода: &lt;https://github.com/FamousMonsterr/ATRussianVoice/releases/tag/v1.3.0&gt; Discord: &lt;https://discord.gg/eaqKZHJM2Y&gt;</p>",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "game:atvoice",
+    "lang:ru",
+    "type:release",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/atvoice/atvoice-russian-release/en",
+   "url": "https://famousmonsterr.github.io/atvoice-site/#post-atvoice-russian-release-en",
+   "title": "ATRussianVoice is out: Russian voices for Adventure Time",
+   "language": "en",
+   "content_html": "<p>Adventure Time: Pirates of the Enchiridion shipped with English voices and no Russian anywhere. From today the game speaks Russian. ATRussianVoice adds 1313 voiced lines, about 73 minutes of speech, with 18 main characters with their own voices. Every Russian line fits exactly the time slot of its English original, so nothing is cut off. Everything that could not be recorded well (crowd chatter, short shouts, the sea shanties) stays in the original English with Russian subtitles. The main menu gets a new item, About the Russian voice-over, next to the item of the text translation. The installer and the full instruction live on the mod page: https://github.com/FamousMonsterr/ATRussianVoice/releases/tag/v1.3.0 All voices are synthesized from written descriptions of the characters. No actor&#x27;s voice is used or cloned. The mod is unofficial, not connected with Climax Studios, Outright Games or Cartoon Network, and contains no game files; you need your own copy of the game. The original English voice acting stays in place and switches back any time. It stays free. There will be no other voice-over languages for this game: it already ships with voice acting, and Russian was the missing one. Mod page: &lt;https://github.com/FamousMonsterr/ATRussianVoice/releases/tag/v1.3.0&gt; Discord: &lt;https://discord.gg/eaqKZHJM2Y&gt;</p>",
+   "date_published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "game:atvoice",
+    "lang:en",
+    "type:release",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
   {
    "id": "https://famousmonsterr.github.io/atvoice/russian-pack-tested/ru",
    "url": "https://famousmonsterr.github.io/atvoice-site/#post-russian-pack-tested-ru",
