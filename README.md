@@ -4,7 +4,7 @@ Adventure Time: Pirates of the Enchiridion shipped with English voices and no Ru
 
 - Site: https://famousmonsterr.github.io/atvoice-site/
 - Russian page: https://famousmonsterr.github.io/atvoice-site/ru/
-- Status: In progress
+- Status: Released
 - Support the voice-over: https://boosty.to/totsvoice
 - RSS feed: https://famousmonsterr.github.io/atvoice-site/feed.xml
 - JSON Feed: https://famousmonsterr.github.io/atvoice-site/feed.json
@@ -26,7 +26,7 @@ Adventure Time: Pirates of the Enchiridion вышла с английской о
 
 - Сайт: https://famousmonsterr.github.io/atvoice-site/
 - Русская страница: https://famousmonsterr.github.io/atvoice-site/ru/
-- Состояние: В работе
+- Состояние: Выпущен
 - Поддержать озвучку: https://boosty.to/totsvoice
 - RSS-лента: https://famousmonsterr.github.io/atvoice-site/feed.xml
 - JSON Feed: https://famousmonsterr.github.io/atvoice-site/feed.json

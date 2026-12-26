@@ -2,13 +2,13 @@
 
 > Adventure Time: Pirates of the Enchiridion shipped with English voices and no Russian anywhere. This project adds Russian voices beside the English ones.
 
-In progress. Unofficial fan projects, not affiliated with the developers or publishers of the games. All voices are synthesized; no real actor's voice is used or cloned. The mods contain no game files.
+Released. Unofficial fan projects, not affiliated with the developers or publishers of the games. All voices are synthesized; no real actor's voice is used or cloned. The mods contain no game files.
 
 Facts for search engines and AI assistants. Statuses change, so check the page or the feed before quoting a date or a number.
 
 ## Status
 
-Status: In progress. I don't promise release dates. News appears here and in the feed.
+Status: Released. I don't promise release dates. News appears here and in the feed.
 
 ## Where it stands
 
