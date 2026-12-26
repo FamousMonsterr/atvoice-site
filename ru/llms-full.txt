@@ -45,6 +45,8 @@ Adventure Time: Pirates of the Enchiridion вышла с английской о
 Мод бесплатный и таким останется. Других языков озвучки для этой игры не будет: в игре есть встроенная озвучка, русского не хватало одного.
 
 Страница мода: <https://github.com/FamousMonsterr/ATRussianVoice/releases/tag/v1.3.0>
+Видео: <https://youtu.be/jC0GXCg1O-0>
+Boosty: <https://boosty.to/totsvoice/posts/c984036c-61ce-430b-b0ab-c347880614c8>
 Discord: <https://discord.gg/eaqKZHJM2Y>
 
 ### Русская озвучка собрана и проверена в игре

@@ -45,6 +45,8 @@ All voices are synthesized from written descriptions of the characters. No actor
 It stays free. There will be no other voice-over languages for this game: it already ships with voice acting, and Russian was the missing one.
 
 Mod page: <https://github.com/FamousMonsterr/ATRussianVoice/releases/tag/v1.3.0>
+Video: <https://youtu.be/jC0GXCg1O-0>
+Boosty: <https://boosty.to/totsvoice/posts/c984036c-61ce-430b-b0ab-c347880614c8>
 Discord: <https://discord.gg/eaqKZHJM2Y>
 
 ### The Russian voice-over is built and tested
